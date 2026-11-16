@@ -13,6 +13,14 @@
       "tintColor": "166534",
       "versions": [
         {
+          "version": "2.28.1",
+          "buildVersion": "82",
+          "localizedDescription": "- Upcoming games on the Seasons screen now look like they do on the season page: location, past meetings, and Log stats / Score game buttons right on the card.",
+          "date": "2026-11-16T14:24:36.257Z",
+          "size": 1954581,
+          "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.28.1.ipa"
+        },
+        {
           "version": "2.28.0",
           "buildVersion": "81",
           "localizedDescription": "- The Seasons screen has an Upcoming section at the top: the next game for each season, tournament and set of one-off games, soonest first, with the day, kickoff time and tournament. Tap one to open its season.",
@@ -43,20 +51,12 @@
           "date": "2026-11-11T13:57:43.525Z",
           "size": 1953937,
           "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.25.3.ipa"
-        },
-        {
-          "version": "2.25.2",
-          "buildVersion": "77",
-          "localizedDescription": "- In the play-by-play, your player's goals now use the same green dot as the rest of the team's goals.",
-          "date": "2026-11-07T23:26:41.323Z",
-          "size": 1953807,
-          "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.25.2.ipa"
         }
       ],
-      "version": "2.28.0",
-      "versionDate": "2026-11-16T14:12:39.010Z",
-      "size": 1954895,
-      "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.28.0.ipa",
+      "version": "2.28.1",
+      "versionDate": "2026-11-16T14:24:36.257Z",
+      "size": 1954581,
+      "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.28.1.ipa",
       "appPermissions": {}
     },
     {
