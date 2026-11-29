@@ -13,6 +13,14 @@
       "tintColor": "166534",
       "versions": [
         {
+          "version": "2.29.0",
+          "buildVersion": "83",
+          "localizedDescription": "- Shootouts: for a tied game, tick \"Decided by a shootout\" and enter each side's PKs. It counts as a win or loss in the season and tournament records, and shows the shootout score (e.g. \"4–3 PK\") on the game, past meetings, Stats and the recap image.",
+          "date": "2026-11-29T05:29:58.012Z",
+          "size": 1955049,
+          "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.29.0.ipa"
+        },
+        {
           "version": "2.28.1",
           "buildVersion": "82",
           "localizedDescription": "- Upcoming games on the Seasons screen now look like they do on the season page: location, past meetings, and Log stats / Score game buttons right on the card.",
@@ -43,20 +51,12 @@
           "date": "2026-11-11T14:19:01.396Z",
           "size": 1954069,
           "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.26.0.ipa"
-        },
-        {
-          "version": "2.25.3",
-          "buildVersion": "78",
-          "localizedDescription": "- Duplicate match now tells you it worked: the copy opens at the top with a note that you're editing the new copy.",
-          "date": "2026-11-11T13:57:43.525Z",
-          "size": 1953937,
-          "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.25.3.ipa"
         }
       ],
-      "version": "2.28.1",
-      "versionDate": "2026-11-16T14:24:36.257Z",
-      "size": 1954581,
-      "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.28.1.ipa",
+      "version": "2.29.0",
+      "versionDate": "2026-11-29T05:29:58.012Z",
+      "size": 1955049,
+      "downloadURL": "https://raw.githubusercontent.com/KPMonkey/soccer-stats-ios/main/ipa/SoccerStats-2.29.0.ipa",
       "appPermissions": {}
     },
     {
